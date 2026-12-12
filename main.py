@@ -8,7 +8,9 @@ its 2am eater, not merely decorating the line with a score.
 import os
 
 # Single deterministic entry; no input, randomness, or timestamps.
-ENTRY = "★★★☆☆ Two stars withheld until he sleeps. 2:23am, he checked my expiry date, saw March, whispered \"we're both still good,\" then ate me over a 9am deadline. Proof of life, served hot."
+ENTRY = "★★★☆☆ Two stars withheld until he sleeps. 2:23am, he checked my expiry date, saw March, whispered \"we're both still good,\" then ate me. I expire in March. He just hopes he hasn't."
+# Revision: the expiry-date check now carries the payoff — the packet has a
+# printed date in March; the man eating it at 2:23am has no such reassurance.
 
 
 def main():

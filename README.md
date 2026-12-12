@@ -6,9 +6,9 @@
 
 An entry for the [make.fun bounty](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27): one Yelp-style line, in the voice of a single pack of instant noodles rating the person who keeps eating it at 2am.
 
-> ★★★☆☆ Two stars withheld until he sleeps. 2:23am, he checked my expiry date, saw March, whispered "we're both still good," then ate me over a 9am deadline. Proof of life, served hot.
+> ★★★☆☆ Two stars withheld until he sleeps. 2:23am, he checked my expiry date, saw March, whispered "we're both still good," then ate me. I expire in March. He just hopes he hasn't.
 
-182 characters (Python `len`, stars included, excluding the trailing newline written to `entry.txt`).
+179 characters (Python `len`, stars included, excluding the trailing newline written to `entry.txt`).
 
 ## Run
 
